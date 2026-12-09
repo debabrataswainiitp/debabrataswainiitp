@@ -16,13 +16,12 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - name: Generate snake SVGs
+      - name: Generate snake SVG (warm colours)
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake.svg
-            dist/github-snake-dark.svg?palette=github-dark
+            dist/github-snake-dark.svg?color_snake=#E76F51&color_dots=#1f1b15,#4a3a22,#7a5a2a,#c98a3a,#F4A261
 
       - name: Push to the output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
