@@ -1,5 +1,4 @@
 <div align="center">
-
 <img src="./assets/header.svg" alt="Debabrata Swain - Full Stack Developer" width="100%"/>
 
 <br/>
