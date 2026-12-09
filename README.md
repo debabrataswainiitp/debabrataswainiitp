@@ -80,14 +80,9 @@
   <a href="https://github.com/debabrataswainiitp/KODA">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=debabrataswainiitp&repo=KODA&bg_color=14110E&border_color=322C22&title_color=F4A261&icon_color=E76F51&text_color=E8DFCF&border_radius=14" alt="KODA"/>
   </a>
-</div>
-
-<div align="center">
   <a href="https://github.com/debabrataswainiitp/VITREON">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=debabrataswainiitp&repo=VITREON&bg_color=14110E&border_color=322C22&title_color=F4A261&icon_color=E76F51&text_color=E8DFCF&border_radius=14" alt="VITREON"/>
   </a>
-</div>
-<div align="center">
   <a href="https://github.com/debabrataswainiitp/pineapple-os">
     <img src="https://github-stats-extended.vercel.app/api/pin/?username=debabrataswainiitp&repo=pineapple-os&bg_color=14110E&border_color=322C22&title_color=F4A261&icon_color=E76F51&text_color=E8DFCF&border_radius=14" alt="Pineapple-OS"/>
   </a>
